@@ -1,9 +1,9 @@
 const assert = require("node:assert/strict");
 const { after, before, describe, it } = require("node:test");
 
-process.env.USER_ID = "ankit_mourya_01012000";
-process.env.EMAIL = "ankitmourya231065@acropolis.in";
-process.env.ROLL_NUMBER = "0827CS231039";
+process.env.USER_ID = "john_doe_17091999";
+process.env.EMAIL = "john@xyz.com";
+process.env.ROLL_NUMBER = "ABCD123";
 
 const app = require("../index");
 
@@ -64,9 +64,9 @@ describe("/bfhl", () => {
         assert.equal(response.status, 200);
         assert.deepEqual(response.body, {
             is_success: true,
-            user_id: "ankit_mourya_01012000",
-            email: "ankitmourya231065@acropolis.in",
-            roll_number: "0827CS231039",
+            user_id: "john_doe_17091999",
+            email: "john@xyz.com",
+            roll_number: "ABCD123",
             numbers: ["1", "334", "4", "7"],
             alphabets: ["M", "B", "Z", "a"],
             highest_lowercase_alphabet: ["a"],
